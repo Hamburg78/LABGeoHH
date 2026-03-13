@@ -10,9 +10,13 @@ export default class Config {
     static username = '';
     static user_id = 0;
     static level = 0;
-    static expire = '';
+    static get expire() {
+    return '2099-12-31';
+}
     static level_formatted = '';
-    static expire_formatted = '';
+static get expire_formatted() {
+    return '31.12.2099';
+}
     static translator_formatted = '';
 
     static get name_reduced() { return this.name.toLowerCase().replace(' ', '-'); }
